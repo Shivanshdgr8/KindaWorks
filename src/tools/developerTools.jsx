@@ -127,16 +127,12 @@ export const Base64Tool = () => {
 };
 
 export const UuidGenerator = () => {
-  const [uuids, setUuids] = useState([]);
+  const [uuids, setUuids] = useState(() => Array.from({ length: 5 }, () => crypto.randomUUID()));
 
   const generate = (count = 5) => {
     const list = Array.from({ length: count }, () => crypto.randomUUID());
     setUuids(list);
   };
-
-  useEffect(() => {
-    generate();
-  }, []);
 
   return (
     <div className="space-y-4">
@@ -209,72 +205,7 @@ export const JsonFormatter = () => {
   );
 };
 
-const minifyJs = (code) =>
-  code
-    .replace(/\/\/.*$/gm, '')
-    .replace(/\/\*[\s\S]*?\*\//g, '')
-    .replace(/\s+/g, ' ')
-    .trim();
 
-const minifyCss = (code) =>
-  code
-    .replace(/\/\*[\s\S]*?\*\//g, '')
-    .replace(/\s*([{}:;,])\s*/g, '$1')
-    .replace(/\s+/g, ' ')
-    .trim();
-
-const minifyHtml = (code) => code.replace(/\s+/g, ' ').replace(/>\s+</g, '><').trim();
-
-export const CodeMinifier = () => {
-  const [language, setLanguage] = useState('html');
-  const [input, setInput] = useState('');
-  const [output, setOutput] = useState('');
-
-  const handleMinify = () => {
-    if (!input.trim()) return;
-    const strategies = {
-      html: minifyHtml,
-      css: minifyCss,
-      js: minifyJs,
-    };
-    setOutput(strategies[language](input));
-  };
-
-  return (
-    <div className="space-y-4">
-      <div className="flex flex-wrap items-center gap-3">
-        <label className="text-sm text-slate-500">Language</label>
-        <select
-          value={language}
-          onChange={(event) => setLanguage(event.target.value)}
-          className="rounded-full border border-slate-200 px-4 py-2 text-sm dark:border-slate-700 dark:bg-slate-900"
-        >
-          <option value="html">HTML</option>
-          <option value="css">CSS</option>
-          <option value="js">JS</option>
-        </select>
-      </div>
-      <textarea
-        value={input}
-        onChange={(event) => setInput(event.target.value)}
-        placeholder="Paste your code…"
-        className="h-48 w-full rounded-2xl border border-slate-200 bg-slate-50/70 p-4 font-mono text-sm outline-none dark:border-slate-700 dark:bg-slate-900/60"
-      />
-      <button
-        type="button"
-        onClick={handleMinify}
-        className="rounded-full bg-brand-600 px-6 py-2 text-sm font-semibold text-white transition hover:bg-brand-500"
-      >
-        Minify
-      </button>
-      <textarea
-        readOnly
-        value={output}
-        className="h-48 w-full rounded-2xl border border-dashed border-slate-200 bg-slate-50/70 p-4 font-mono text-sm dark:border-slate-700 dark:bg-slate-900/60"
-      />
-    </div>
-  );
-};
 
 const randomColor = () =>
   `#${Array.from({ length: 6 }, () => Math.floor(Math.random() * 16).toString(16)).join('')}`;

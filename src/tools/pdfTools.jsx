@@ -120,7 +120,6 @@ export const PdfMerger = () => {
     setStatus('Merging PDFs…');
     const merged = await PDFDocument.create();
     for (const file of files) {
-      // eslint-disable-next-line no-await-in-loop
       const bytes = await file.arrayBuffer();
       const pdf = await PDFDocument.load(bytes);
       const copied = await merged.copyPages(pdf, pdf.getPageIndices());
@@ -307,7 +306,7 @@ export const PdfPasswordManager = () => {
         const decrypted = await crypto.subtle.decrypt({ name: 'AES-GCM', iv }, key, content);
         downloadFile(decrypted, file.name.replace('.secure', ''), 'application/pdf');
         setStatus('Password removed.');
-      } catch (error) {
+      } catch {
         setStatus('Invalid password or file.');
       }
     }

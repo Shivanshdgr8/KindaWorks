@@ -157,13 +157,7 @@ export const tools = [
     categories: ['image-tools'],
     icon: ScanSearch,
   },
-  {
-    id: 'grayscale-converter',
-    name: 'Grayscale Converter',
-    description: 'Turn photos into monochrome instantly.',
-    categories: ['image-tools'],
-    icon: Contrast,
-  },
+
   {
     id: 'background-remover',
     name: 'Background Remover',
@@ -289,13 +283,7 @@ export const tools = [
   },
 
   // Calculators
-  {
-    id: 'standard-calculator',
-    name: 'Standard Calculator',
-    description: 'Everyday arithmetic with history.',
-    categories: ['calculators'],
-    icon: Calculator,
-  },
+
   {
     id: 'scientific-calculator',
     name: 'Scientific Calculator',
@@ -303,64 +291,11 @@ export const tools = [
     categories: ['calculators'],
     icon: FunctionSquare,
   },
-  {
-    id: 'age-calculator',
-    name: 'Age Calculator',
-    description: 'Calculate age down to days.',
-    categories: ['calculators'],
-    icon: Cake,
-  },
-  {
-    id: 'bmi-calculator',
-    name: 'BMI Calculator',
-    description: 'Check BMI with instant status.',
-    categories: ['calculators'],
-    icon: HeartPulse,
-  },
-  {
-    id: 'loan-calculator',
-    name: 'Loan/EMI Calculator',
-    description: 'Plan payments and amortization.',
-    categories: ['calculators'],
-    icon: Landmark,
-  },
-  {
-    id: 'gst-calculator',
-    name: 'GST Calculator',
-    description: 'Add or remove GST from totals.',
-    categories: ['calculators'],
-    icon: Receipt,
-  },
-  {
-    id: 'discount-calculator',
-    name: 'Discount Calculator',
-    description: 'Stack discounts and compare prices.',
-    categories: ['calculators'],
-    icon: Tag,
-  },
-  {
-    id: 'percentage-calculator',
-    name: 'Percentage Calculator',
-    description: 'Find change, part, or whole instantly.',
-    categories: ['calculators'],
-    icon: Percent,
-  },
+
 
   // Text Tools
-  {
-    id: 'word-counter',
-    name: 'Word Counter',
-    description: 'Track words, sentences, and reading time.',
-    categories: ['text-tools'],
-    icon: Text,
-  },
-  {
-    id: 'character-counter',
-    name: 'Character Counter',
-    description: 'Count characters with/without spaces.',
-    categories: ['text-tools'],
-    icon: CircleDot,
-  },
+
+
   {
     id: 'case-converter',
     name: 'Case Converter',
@@ -389,13 +324,7 @@ export const tools = [
     categories: ['text-tools', 'developer-tools'],
     icon: Shield,
   },
-  {
-    id: 'lorem-ipsum-generator',
-    name: 'Lorem Ipsum Generator',
-    description: 'Generate placeholder paragraphs.',
-    categories: ['text-tools', 'developer-tools'],
-    icon: AlignLeft,
-  },
+
   {
     id: 'slug-generator',
     name: 'Slug Generator',
@@ -440,13 +369,7 @@ export const tools = [
     categories: ['developer-tools', 'text-tools'],
     icon: CurlyBraces,
   },
-  {
-    id: 'code-minifier',
-    name: 'HTML/CSS/JS Minifier',
-    description: 'Strip comments and whitespace.',
-    categories: ['developer-tools', 'converters'],
-    icon: FileCode,
-  },
+
   {
     id: 'color-palette-generator',
     name: 'Color Palette Generator',
@@ -463,34 +386,10 @@ export const tools = [
   },
 
   // Utility Tools
-  {
-    id: 'todo-app',
-    name: 'Todo App',
-    description: 'Plan your day with priorities.',
-    categories: ['utility-tools'],
-    icon: CheckSquare,
-  },
-  {
-    id: 'notes-app',
-    name: 'Notes App',
-    description: 'Lightweight, markdown-friendly notes.',
-    categories: ['utility-tools'],
-    icon: StickyNote,
-  },
-  {
-    id: 'stopwatch',
-    name: 'Stopwatch',
-    description: 'Track laps with millisecond precision.',
-    categories: ['utility-tools'],
-    icon: Timer,
-  },
-  {
-    id: 'timer',
-    name: 'Timer',
-    description: 'Set focus sprints and alarms.',
-    categories: ['utility-tools'],
-    icon: AlarmClock,
-  },
+
+
+
+
   {
     id: 'unit-converter',
     name: 'Unit Converter',
@@ -519,12 +418,6 @@ export const tools = [
     categories: ['utility-tools', 'developer-tools'],
     icon: Globe,
   },
-  {
-    id: 'user-agent-detector',
-    name: 'User-Agent Detector',
-    description: 'Inspect browser and device details.',
-    categories: ['utility-tools', 'developer-tools'],
-    icon: MonitorSmartphone,
-  },
+
 ];
 

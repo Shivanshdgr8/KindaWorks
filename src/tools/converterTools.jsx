@@ -40,7 +40,7 @@ const FfmpegTool = ({ label, commandBuilder, outputName }) => {
     setWorking(true);
     setStatus('Loading FFmpeg (first run may take ~10s)…');
     try {
-    const { ffmpeg, fetchFile } = await loadFfmpeg();
+      const { ffmpeg, fetchFile } = await loadFfmpeg();
       setStatus('Processing media…');
       ffmpeg.FS('writeFile', 'input', await fetchFile(selectedFile));
       const { args, extension, mime } = commandBuilder(selectedFile);
@@ -50,7 +50,7 @@ const FfmpegTool = ({ label, commandBuilder, outputName }) => {
       ffmpeg.FS('unlink', 'input');
       ffmpeg.FS('unlink', `output.${extension}`);
       setStatus('Done! Download should start automatically.');
-    } catch (error) {
+    } catch {
       setStatus('Unable to convert file. Please try another input.');
     } finally {
       setWorking(false);

@@ -23,7 +23,7 @@ export const toolRegistry = {
   'image-cropper': fromImage('ImageCropper'),
   'image-format-converter': fromImage('ImageFormatConverter'),
   'image-ocr': fromImage('ImageOcr'),
-  'grayscale-converter': fromImage('GrayscaleConverter'),
+
   'background-remover': fromImage('BackgroundRemover'),
   'color-picker': fromImage('ColorPicker'),
 
@@ -47,23 +47,18 @@ export const toolRegistry = {
   'code-formatter': fromConverter('CodeFormatter'),
 
   // Calculators
-  'standard-calculator': fromCalculator('StandardCalculator'),
+
   'scientific-calculator': fromCalculator('ScientificCalculator'),
-  'age-calculator': fromCalculator('AgeCalculator'),
-  'bmi-calculator': fromCalculator('BmiCalculator'),
-  'loan-calculator': fromCalculator('LoanCalculator'),
-  'gst-calculator': fromCalculator('GstCalculator'),
-  'discount-calculator': fromCalculator('DiscountCalculator'),
-  'percentage-calculator': fromCalculator('PercentageCalculator'),
+
 
   // Text tools
-  'word-counter': fromText('WordCounter'),
-  'character-counter': fromText('CharacterCounter'),
+
+
   'case-converter': fromText('CaseConverter'),
   'remove-duplicate-lines': fromText('RemoveDuplicateLines'),
   'remove-extra-spaces': fromText('RemoveExtraSpaces'),
   'encrypt-decrypt-text': fromText('EncryptDecryptText'),
-  'lorem-ipsum-generator': fromText('LoremIpsumGenerator'),
+
   'slug-generator': fromText('SlugGenerator'),
 
   // Developer tools
@@ -72,19 +67,16 @@ export const toolRegistry = {
   'base64-tool': fromDeveloper('Base64Tool'),
   'uuid-generator': fromDeveloper('UuidGenerator'),
   'json-formatter': fromDeveloper('JsonFormatter'),
-  'code-minifier': fromDeveloper('CodeMinifier'),
+
   'color-palette-generator': fromDeveloper('ColorPaletteGenerator'),
   'regex-tester': fromDeveloper('RegexTester'),
 
   // Utility tools
-  'todo-app': fromUtility('TodoApp'),
-  'notes-app': fromUtility('NotesApp'),
-  'stopwatch': fromUtility('Stopwatch'),
-  'timer': fromUtility('TimerTool'),
+
   'unit-converter': fromUtility('UnitConverter'),
   'password-generator': fromUtility('PasswordGenerator'),
   'random-number-generator': fromUtility('RandomNumberGenerator'),
   'ip-finder': fromUtility('IpFinder'),
-  'user-agent-detector': fromUtility('UserAgentDetector'),
+
 };
 
