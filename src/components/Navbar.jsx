@@ -5,6 +5,8 @@ import ThemeToggle from './ThemeToggle';
 import SearchInput from './SearchInput';
 import { categories } from '../data/toolData';
 
+import Logo from '../assets/logo.png';
+
 const Navbar = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -15,8 +17,9 @@ const Navbar = () => {
     <header className="sticky top-0 z-40 border-b border-slate-100 bg-white/90 backdrop-blur-xl dark:border-slate-800 dark:bg-slate-900/80">
       <div className="mx-auto flex w-full max-w-7xl flex-col gap-4 px-4 py-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between gap-4">
-          <Link to="/" className="flex items-center gap-2">
-            <span className="rounded-2xl bg-brand-600 px-3 py-1 text-base font-semibold tracking-tight text-white">
+          <Link to="/" className="flex items-center gap-2.5 hover:opacity-80 transition-opacity">
+            <img src={Logo} alt="KindaWorks" className="h-8 w-8" />
+            <span className="text-xl font-bold tracking-tight text-slate-900 dark:text-white">
               KindaWorks
             </span>
           </Link>
